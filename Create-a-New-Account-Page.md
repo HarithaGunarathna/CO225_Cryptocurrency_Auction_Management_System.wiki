@@ -1,4 +1,4 @@
-After clicking the "Create a New Account" Button, the users will be lead to this page.
+### After clicking the "Create a New Account" Button, the users will be lead to this page.
 Here users will be asked to provide,
 
 * A Username.
