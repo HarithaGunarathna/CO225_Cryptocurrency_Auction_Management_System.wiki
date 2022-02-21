@@ -1,7 +1,7 @@
+## In this Page the User will be Asked to Give their username and the Password to Log into their Account.
+
 ### After Pressing Sign-in As a Client Button the User will enter to this page or,
 ### After Creating a New Account the User will enter to this page.
-
-## In this Page the User will be Asked to Give their username and the Password to Log into their Account.
 
 When the Username and Password is provided by the user and Pressing the "Go" Button, the program will first Check in the Firebase database to see whether a branch named by the provided username Exists. 
 * If it doesn't exist,
