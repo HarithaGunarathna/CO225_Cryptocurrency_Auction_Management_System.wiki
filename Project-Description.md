@@ -1,4 +1,4 @@
-# Welcome to the CO225 Cryptocurrency Auction Management System wiki!
+## App Name : Cypto Lite
 
 ## Group Members
 1. J.M.I.H Jayakody (E/18/149)
