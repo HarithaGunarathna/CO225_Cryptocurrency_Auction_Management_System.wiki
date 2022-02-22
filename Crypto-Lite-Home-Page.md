@@ -9,3 +9,7 @@ Upon Pressing Sign-in As a Client Button
 
 Upon Pressing Create a New Account Button
 * User will be directed to the Create a New Account Page
+
+### Design
+![1](https://user-images.githubusercontent.com/73560989/155117608-711f54d6-53ed-4ebd-a0a3-b3e286da67fb.png)
+
