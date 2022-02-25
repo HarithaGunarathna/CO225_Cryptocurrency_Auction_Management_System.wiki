@@ -1,4 +1,4 @@
-# Welcome to the CO225_Cryptocurrency_Auction_Management_System wiki!
+# Welcome to the CO225 Cryptocurrency Auction Management System wiki!
 
 ## Contents
 * [Project Description](https://github.com/HarithaGunarathna/CO225_Cryptocurrency_Auction_Management_System/wiki/Project-Description)
