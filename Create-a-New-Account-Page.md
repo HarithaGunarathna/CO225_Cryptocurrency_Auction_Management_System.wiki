@@ -10,5 +10,5 @@ After Providing details, and upon clicking of "GO" Button, the program will chec
 The program will lead to the "Sign-in As a Client" Page upon a successful entry of a new account.
 
 ### Design
-![6](https://user-images.githubusercontent.com/73560989/155345941-5f397285-d55f-43b2-96c4-25a468bf9feb.png)
+![2](https://user-images.githubusercontent.com/73560989/169418970-8784d598-bb3b-4477-841d-fe8a52ff430b.PNG)
 
