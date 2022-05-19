@@ -13,7 +13,8 @@ When the Username and Password is provided by the user and Pressing the "Go" But
 If the above conditions upholds the user will be able to enter to their Homepage By clicking the "GO" Button   
 
 ### Design
-![2](https://user-images.githubusercontent.com/73560989/155346095-95c2bf84-4673-4d28-950c-01b0e4ad3cbb.png)
+
+![5](https://user-images.githubusercontent.com/73560989/169419236-bbc074d6-ce6e-4b99-8c53-463c7a80db0d.PNG)
 
 
 
